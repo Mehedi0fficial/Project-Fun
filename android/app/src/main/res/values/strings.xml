@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Soil Science-II</string>
+    <string name="title_activity_main">Soil Science-II</string>
+    <string name="package_name">com.soilscience.studyguide</string>
+    <string name="custom_url_scheme">com.soilscience.studyguide</string>
+</resources>

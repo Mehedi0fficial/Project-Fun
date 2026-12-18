@@ -1,0 +1,8 @@
+{
+	"appId": "com.soilscience.studyguide",
+	"appName": "Soil Science-II",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	}
+}

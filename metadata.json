@@ -1,0 +1,6 @@
+{
+  "name": "Soil Science-II (0813-2207) Exam Priority Guide",
+  "description": "Interactive final exam priority list, revision tracker, and visual study lab for Soil Science-II (0813-2207).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
